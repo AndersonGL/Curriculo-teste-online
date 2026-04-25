@@ -1,6 +1,6 @@
-# Curriculo Online Marcelo Gouveia da Silva
+# Curriculo Online Laura Mende Ribeiro (Ficticio)
 
 ## Projeto
 
-**URL**: https://marcelo-gouveia.vercel.app
+**URL**: https://curriculo-teste-online.vercel.app
 
